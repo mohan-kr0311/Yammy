@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Laptop",
+        "price": 72000.0,
+        "date": "03 Aug 2026"
+    },
+    {
+        "name": "Smart Phone",
+        "price": 22000.0,
+        "date": "05 Aug 2026"
+    },
+    {
+        "name": "Books",
+        "price": 2350.0,
+        "date": "08 Aug 2026"
+    },
+    {
+        "name": "Tea and Snacks",
+        "price": 1250.0,
+        "date": "12 Aug 2026"
+    },
+    {
+        "name": "Smart Watch",
+        "price": 2500.0,
+        "date": "15 Aug 2026"
+    },
+    {
+        "name": "Rice",
+        "price": 4100.0,
+        "date": "22 Aug 2026"
+    },
+    {
+        "name": " Green Vegitable",
+        "price": 250.0,
+        "date": "25 Aug 2026"
+    },
+    {
+        "name": "Collage Fee",
+        "price": 53000.0,
+        "date": "30 Aug 2026"
+    }
+]
